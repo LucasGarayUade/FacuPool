@@ -164,6 +164,9 @@ h3 { font-size: 1.15rem; font-weight: 700; }
     --bs-btn-active-color: var(--fp-azul);
     --bs-btn-active-bg: #D3DCE5;
     --bs-btn-active-border-color: var(--fp-azul);
+    --bs-btn-disabled-color: #6B7885;
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: #C3CDD7;
     --bs-btn-focus-shadow-rgb: 31, 78, 121;
 }
 
@@ -174,6 +177,9 @@ h3 { font-size: 1.15rem; font-weight: 700; }
     --bs-btn-hover-border-color: var(--fp-azul-fuerte);
     --bs-btn-active-bg: var(--fp-azul-fuerte);
     --bs-btn-active-border-color: var(--fp-azul-fuerte);
+    --bs-btn-disabled-color: #6B7885;
+    --bs-btn-disabled-bg: #E3E8ED;
+    --bs-btn-disabled-border-color: #E3E8ED;
 }
 
 .btn-claro {
